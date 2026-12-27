@@ -1,4 +1,4 @@
-![elkollege](.github/cover.svg)
+![elkollege — чёрная бабочка над раскрытой книгой и летящими страницами](.github/cover.webp)
 
 <a name="elkollege"></a>**Электростальский колледж** · Неофициальная версия сайта
 
